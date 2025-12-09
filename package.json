@@ -1,0 +1,31 @@
+{
+  "name": "main-of-salman-|-unemployment-final-boss",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "react": "^19.2.1",
+    "framer-motion": "10.16.4",
+    "lucide-react": "0.292.0",
+    "react-dom": "^19.2.1",
+    "express": "^5.2.1",
+    "nodemailer": "^7.0.11",
+    "cors": "^2.8.5",
+    "path": "^0.12.7",
+    "dotenv": "^17.2.3",
+    "fs": "^0.0.1-security",
+    "url": "^0.11.4",
+    "@google/genai": "^1.32.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.14.0",
+    "@vitejs/plugin-react": "^5.0.0",
+    "typescript": "~5.8.2",
+    "vite": "^6.2.0"
+  }
+}
